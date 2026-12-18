@@ -1,12 +1,10 @@
-<!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Harsh%20Gupta&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20.NET%20%26%20C%23%20%7C%20Full%20Stack%20Developer%20(ASP.NET%20Core%20%26%20React)&descAlignY=58&descSize=18&animation=fadeIn" alt="Harsh Gupta — Software Engineer, .NET and C# developer, Full Stack Developer (ASP.NET Core and React)" width="100%" />
+<!-- Banner (self-hosted SVG so it never depends on a third-party renderer) -->
+<img src="./assets/banner.svg" alt="Harsh Gupta — Software Engineer, .NET and C# developer, Full Stack Developer (ASP.NET Core and React)" width="100%" />
 
 <!-- Animated intro -->
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Harsh+Gupta;Software+Engineer+(.NET+%C2%B7+C%23+%C2%B7+Azure);Full+Stack+Developer+(ASP.NET+Core+%C2%B7+React+%C2%B7+Next.js);Building+developer+tools+%26+AI-agent+integrations" alt="Typing SVG: Hi, I'm Harsh Gupta, Software Engineer (.NET, C#, Azure), Full Stack Developer (ASP.NET Core, React, Next.js), building developer tools and AI-agent integrations" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0E75B6&center=true&vCenter=true&width=950&lines=Hi+%F0%9F%91%8B+I'm+Harsh+Gupta;Software+Engineer+(.NET+%C2%B7+C%23+%C2%B7+Azure);Full+Stack+Developer+(ASP.NET+Core+%C2%B7+React+%C2%B7+Next.js);Building+developer+tools+%26+AI-agent+integrations" alt="Typing SVG: Hi, I'm Harsh Gupta, Software Engineer (.NET, C#, Azure), Full Stack Developer (ASP.NET Core, React, Next.js), building developer tools and AI-agent integrations" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=harsh3341&label=Profile%20views&color=0e75b6&style=flat" alt="Harsh Gupta GitHub profile views" />
